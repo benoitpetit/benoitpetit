@@ -1,72 +1,78 @@
-# 👋 Hi, I'm Ben
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://tuile-svg.devbyben.workers.dev/svg?c=eyJzdHlsZSI6InRlcm1pbmFsIiwidGl0bGUiOiJIZXksIEknbSBCZW4g8J-RiyIsInN1YnRpdGxlIjoiRnJlbmNoIHdlYiBkZXZlbG9wZXIgJiBkaWdpdGFsIGlubm92YXRvci4gIiwidGhlbWUiOiJkYXJrIiwiZm9udCI6InNhbnMiLCJhY2NlbnQiOiIjNGY0NmU1IiwiYWNjZW50MiI6IiM4MThjZjgiLCJpY29uIjoiYm9sdCIsImN1c3RvbUljb24iOiIiLCJjaGlwcyI6W10sInByb2dyZXNzIjo3MiwiYW5pbWF0aW9uIjoic2NhbiIsInNwZWVkIjoxLCJ3aWR0aCI6OTYwLCJoZWlnaHQiOjIwMCwicmFkaXVzIjo2fQ&amp;theme=light">
+    <img src="https://tuile-svg.devbyben.workers.dev/svg?c=eyJzdHlsZSI6InRlcm1pbmFsIiwidGl0bGUiOiJIZXksIEknbSBCZW4g8J-RiyIsInN1YnRpdGxlIjoiRnJlbmNoIHdlYiBkZXZlbG9wZXIgJiBkaWdpdGFsIGlubm92YXRvci4gIiwidGhlbWUiOiJkYXJrIiwiZm9udCI6InNhbnMiLCJhY2NlbnQiOiIjNGY0NmU1IiwiYWNjZW50MiI6IiM4MThjZjgiLCJpY29uIjoiYm9sdCIsImN1c3RvbUljb24iOiIiLCJjaGlwcyI6W10sInByb2dyZXNzIjo3MiwiYW5pbWF0aW9uIjoic2NhbiIsInNwZWVkIjoxLCJ3aWR0aCI6OTYwLCJoZWlnaHQiOjIwMCwicmFkaXVzIjo2fQ&amp;theme=dark" alt="Hey, I&#39;m Ben 👋">
+  </picture>
+</p>
 
-Developer & Open Source Craftsman | CLI Tools Creator | AI Integration
+   
+[Website](https://devbyben.fr) · [Blog](https://devbyben.fr/blog) · [X(twitter)](https://x.com/@devbyben) · [Bluesky](https://devbyben.bsky.social) · [Mastodon](https://devbyben.fr/@devbyben) · [Contact](mailto:contact@devbyben.fr)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-devbyben.fr-00D4AA?style=for-the-badge&logo=firefox)](https://devbyben.fr)
-[![Mastodon](https://img.shields.io/badge/Mastodon-@devbyben-6364FF?style=for-the-badge&logo=mastodon)](https://devbyben.fr/@devbyben)
-[![Email](https://img.shields.io/badge/Contact-contact@devbyben.fr-EA4335?style=for-the-badge&logo=gmail)](mailto:contact@devbyben.fr)
-<a href="https://liberapay.com/devbyben/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg" height="28"></a>
+I'm a developer based in France, building open source software and experimenting with ways to make technology more useful, <br>accessible and independent.
+I mostly work on developer tools, CLI applications, AI agents and local-first software.
 
----
+## 01 / toolbox
 
-## `whoami`
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://benoitpetit.github.io/tuile/badges/go-flat-light.svg">
+    <img alt="Go" src="https://benoitpetit.github.io/tuile/badges/go-flat-dark.svg">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://benoitpetit.github.io/tuile/badges/node-js-chip-static-light.svg">
+    <img alt="Node.js" src="https://benoitpetit.github.io/tuile/badges/node-js-chip-static-dark.svg">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://benoitpetit.github.io/tuile/badges/react-chip-static-light.svg">
+    <img alt="React" src="https://benoitpetit.github.io/tuile/badges/react-chip-static-dark.svg">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://benoitpetit.github.io/tuile/badges/vue-flat-light.svg">
+    <img alt="Vue" src="https://benoitpetit.github.io/tuile/badges/vue-flat-dark.svg">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://benoitpetit.github.io/tuile/badges/docker-chip-static-light.svg">
+    <img alt="Docker" src="https://benoitpetit.github.io/tuile/badges/docker-chip-static-dark.svg">
+  </picture>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://benoitpetit.github.io/tuile/badges/mcp-outline-light.svg">
+  <img src="https://benoitpetit.github.io/tuile/badges/mcp-outline-dark.svg" alt="MCP">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://benoitpetit.github.io/tuile/badges/reasoning-outline-light.svg">
+  <img src="https://benoitpetit.github.io/tuile/badges/reasoning-outline-dark.svg" alt="Reasoning">
+</picture>
 
-```go
-package main
+    
+## 02 / exploring
 
-import "fmt"
+| Area | Interests |
+| :--- | :--- |
+| Developer tools | CLI, SDKs, APIs & developer experience |
+| AI systems | Agents, MCP, RAG & responsible integration |
+| Local-first | Privacy, self-hosting & digital autonomy |
+| Automation | Human-centered workflows & software maintenance |
 
-type Developer struct {
-    Name        string
-    Profession  string
-    Location    string
-    Languages   []string
-    Experience  string
-    FocusAreas  []string
-    TechStack   []string
-    Specialties []string
-}
+## 03 / open source footprint
 
-func main() {
-    ben := Developer{
-        Name:       "Benoit (Ben)",
-        Profession: "Developer & Open Source Solutions Craftsman",
-        Location:   "France",
-        Languages:  []string{"French", "English"},
-        Experience: "8+ years",
-        FocusAreas: []string{
-            "CLI Tools and Developer Interfaces",
-            "AI Integration and Automation",
-            "Productivity Solutions",
-            "APIs and SDKs",
-        },
-        TechStack: []string{
-            "Go", "JavaScript", "TypeScript", "Node.js", "Python",
-            "Vue.js", "React", "Docker", "Linux", "Git",
-        },
-        Specialties: []string{
-            "Command Line Tools", "AI Integration", "Developer Tools",
-            "API Development", "Open Source Solutions",
-        },
-    }
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://tuile-svg.devbyben.workers.dev/stats?user=benoitpetit&amp;view=compact&amp;font=sans&amp;animation=none&amp;accent=%230ea5e9&amp;theme=light">
+    <img src="https://tuile-svg.devbyben.workers.dev/stats?user=benoitpetit&amp;view=compact&amp;font=sans&amp;animation=none&amp;accent=%230ea5e9&amp;theme=dark" alt="@benoitpetit GitHub stats">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://tuile-svg.devbyben.workers.dev/chart?user=benoitpetit&amp;type=top-repos&amp;style=bars&amp;font=sans&amp;animation=none&amp;theme=light">
+    <img src="https://tuile-svg.devbyben.workers.dev/chart?user=benoitpetit&amp;type=top-repos&amp;style=bars&amp;font=sans&amp;animation=none&amp;theme=dark" alt="top-repos chart for @benoitpetit">
+  </picture>
 
-    fmt.Printf("Loading profile for: %s...\n", ben.Name)
-}
-```
+<p align="center">
+  If my work is useful to you, contributions, feedback and support are always welcome.
+</p>
 
-## Tech Stack
+<p align="center">
+  <a href="https://buymeacoffee.com/devbyben">Buy Me a Coffee</a>
+  ·
+  <a href="https://liberapay.com/devbyben">Liberapay</a>
+</p>
 
-- Languages: Go, Python, JavaScript, TypeScript, Node.js
-- Frontend: React, Vue.js, Next.js, HTML5/CSS3
-- Backend & DB: REST, GraphQL | PostgreSQL, MongoDB, Redis
-- DevOps & Infra: Docker, Ansible, Linux, GitHub Actions, Digital Ocean, CloudFlare
-
-## Projects & Articles
-
-I love creating solutions to enhance developer experience (DX) and sharing what I learn along the way.
-- 👉 **[Explore all my projects on devbyben.fr/projects](https://devbyben.fr/projects)**
-- 📝 **[Read my technical articles on devbyben.fr/blog](https://devbyben.fr/blog)**
- 
----
-
-**💬 Interested in collaborating on an innovative project or discussing tech? [Send me a pm!](https://piaille.fr/share?text=@devbyben&visibility=direct)**
+<p align="center">
+  <sub>Made with curiosity, coffee and <a href="https://github.com/benoitpetit/tuile">Tuile</a>.</sub>
+</p>
