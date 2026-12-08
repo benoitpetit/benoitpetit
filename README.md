@@ -14,8 +14,8 @@ I mostly work on developer tools, CLI applications, AI agents and local-first so
 ## 01 / toolbox
 
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://benoitpetit.github.io/tuile/badges/go-flat-light.svg">
-    <img alt="Go" src="https://benoitpetit.github.io/tuile/badges/go-flat-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://benoitpetit.github.io/tuile/badges/go-chip-static-light.svg">
+    <img src="https://benoitpetit.github.io/tuile/badges/go-chip-static-dark.svg" alt="Go" style="display:inline-block;vertical- align:middle;border:0;height:auto">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://benoitpetit.github.io/tuile/badges/node-js-chip-static-light.svg">
@@ -26,8 +26,8 @@ I mostly work on developer tools, CLI applications, AI agents and local-first so
     <img alt="React" src="https://benoitpetit.github.io/tuile/badges/react-chip-static-dark.svg">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://benoitpetit.github.io/tuile/badges/vue-flat-light.svg">
-    <img alt="Vue" src="https://benoitpetit.github.io/tuile/badges/vue-flat-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://benoitpetit.github.io/tuile/badges/styles/vue-chip-light.svg">
+    <img src="https://benoitpetit.github.io/tuile/badges/styles/vue-chip-dark.svg" alt="Vue">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://benoitpetit.github.io/tuile/badges/docker-chip-static-light.svg">
